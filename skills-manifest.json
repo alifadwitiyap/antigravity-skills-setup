@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "name": "antigravity-skills-setup",
+  "target": "Google Antigravity / Gemini CLI",
+  "skillsCliPackages": [
+    {
+      "source": "addyosmani/agent-skills",
+      "skills": ["*"],
+      "count": 25,
+      "category": "engineering"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skills": ["*"],
+      "count": 40,
+      "category": "engineering-workflow"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skills": ["*"],
+      "count": 20,
+      "category": "animation-ui"
+    },
+    {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "skills": ["*"],
+      "skillNames": [
+        "banner-design",
+        "brand",
+        "design",
+        "design-system",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "count": 7,
+      "category": "design"
+    },
+    {
+      "source": "DietrichGebert/ponytail",
+      "skills": ["*"],
+      "skillNames": [
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review"
+      ],
+      "count": 6,
+      "category": "code-quality"
+    },
+    {
+      "source": "shadcn/ui",
+      "skills": ["*"],
+      "skillNames": ["shadcn", "migrate-radix-to-base"],
+      "count": 2,
+      "category": "ui-components"
+    },
+    {
+      "source": "Leonxlnx/taste-skill",
+      "skills": ["*"],
+      "skillNames": ["design-taste-frontend"],
+      "count": 1,
+      "category": "design"
+    },
+    {
+      "source": "sergebulaev/linkedin-skills",
+      "skills": ["*"],
+      "skillNames": ["linkedin-marketing"],
+      "count": 1,
+      "category": "marketing"
+    },
+    {
+      "source": "streamlit/agent-skills",
+      "skills": ["*"],
+      "skillNames": ["developing-with-streamlit"],
+      "count": 1,
+      "category": "python-ui"
+    },
+    {
+      "source": "vercel-labs/skills",
+      "skills": ["*"],
+      "skillNames": ["find-skills"],
+      "count": 1,
+      "category": "meta"
+    },
+    {
+      "source": "upstash/context7",
+      "skills": ["find-docs"],
+      "count": 1,
+      "category": "docs"
+    },
+    {
+      "source": "https://clawhub.ai/thesethrose/skills/context7",
+      "skills": ["context7"],
+      "count": 1,
+      "category": "docs"
+    },
+    {
+      "source": "ayghri/i-have-adhd",
+      "skills": ["i-have-adhd"],
+      "count": 1,
+      "category": "output-style"
+    },
+    {
+      "source": "HKUDS/CLI-Anything",
+      "skills": ["cli-anything", "cli-hub-meta-skill"],
+      "fullDepth": true,
+      "fallbackGitPaths": {
+        "codex-skill": "cli-anything",
+        "skills/cli-hub-meta-skill": "cli-hub-meta-skill"
+      },
+      "count": 2,
+      "category": "cli-harness"
+    }
+  ],
+  "nativeCliSkills": [
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "primaryCommand": "npx --yes skills@latest add pbakaus/impeccable -g -a antigravity -a gemini-cli -s '*' -y",
+      "alternativeCommand": "npx --yes impeccable install",
+      "count": 1
+    },
+    {
+      "name": "graphify",
+      "repo": "safishamsi/graphify",
+      "pypiPackage": "graphifyy",
+      "commands": [
+        "uv tool install graphifyy || pip install graphifyy",
+        "graphify install"
+      ],
+      "count": 1
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "repo": "morluto/rea",
+      "command": "npx --yes rea-agents setup",
+      "count": 1
+    },
+    {
+      "name": "hindsight-coding-agent",
+      "package": "@vectorize-io/hindsight-coding-agents",
+      "command": "npx --yes @vectorize-io/hindsight-coding-agents install all",
+      "optional": true,
+      "count": 1
+    }
+  ],
+  "antigravityPlugins": [
+    {
+      "name": "agy-fast",
+      "repo": "INK-Q/agy-fast",
+      "install": {
+        "windows": "irm https://raw.githubusercontent.com/INK-Q/agy-fast/main/install.ps1 | iex",
+        "unix": "curl -fsSL https://raw.githubusercontent.com/INK-Q/agy-fast/main/install.sh | sh"
+      }
+    },
+    {
+      "name": "context-mode",
+      "repo": "Domush/antigravity-plugin-context-mode",
+      "install": {
+        "all": "npx --yes @domush/antigravity-plugin-context-mode install"
+      }
+    },
+    {
+      "name": "google-antigravity-sdk",
+      "marketplaceId": "antigravity-plugins-official/plugin/google-antigravity-sdk",
+      "install": {
+        "note": "Install via Antigravity plugin marketplace if available"
+      }
+    }
+  ],
+  "globalRules": [
+    {
+      "name": "i-have-adhd",
+      "repo": "ayghri/i-have-adhd",
+      "rawUrl": "https://raw.githubusercontent.com/ayghri/i-have-adhd/main/GEMINI.md",
+      "targetFile": "~/.gemini/config/GEMINI.md",
+      "optional": true
+    }
+  ]
+}
